@@ -1,0 +1,1752 @@
+{
+  
+    "2022": {
+      "B.Tech": {
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/math.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/phy.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/c.pdf.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/chem.pdf.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/em.pdf.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2022/b.tech/cse/1year/1sem/bee.pdf.pdf"
+              
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2022/b.tech/cse/1year/2sem/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2022/b.tech/cse/1year/2sem/chem.pdf.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2022/b.tech/cse/1year/2sem/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2022/b.tech/cse/1year/2sem/phy.pdf.pdf",
+              
+              "Data structures and algo using c++": "http://localhost:3000/aktu/2022/b.tech/cse/1year/2sem/dsa.pdf.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Data Structures": "http://localhost:3000/aktu/2022/b.tech/cse/2year/1sem/dsa.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2022/b.tech/cse/2year/1sem/java.pdf.pdf",
+              "Discrete Mathematics": "http://localhost:3000/aktu/2022/b.tech/cse/2year/1sem/dm.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2022/b.tech/cse/2year/1sem/os.pdf.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2022/b.tech/cse/2year/1sem/coa.pdf.pdf"
+            },
+            "Semester 2": {
+              "DBMS": "http://localhost:3000/aktu/2022/b.tech/cse/2year/2sem/dbms.pdf.pdf",
+              "Design and Analysis of Algorithms": "http://localhost:3000/aktu/2022/b.tech/cse/2year/2sem/daa.pdf.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2022/b.tech/cse/2year/2sem/se.pdf.pdf",
+              "probality and satics": "http://localhost:3000/aktu/2022/b.tech/cse/2year/2sem/ps.pdf.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2022/b.tech/cse/2year/2sem/mm.pdf.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2022/b.tech/cse/3year/1sem/cn.pdf.pdf",
+              "Web Technologies": "http://localhost:3000/aktu/2022/b.tech/cse/3year/1sem/wt.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2022/b.tech/cse/3year/1sem/ai.pdf.pdf",
+              "IOT": "http://localhost:3000/aktu/2022/b.tech/cse/3year/1sem/iot.pdf.pdf"
+            },
+            "Semester 2": {
+              "Cyber Security": "http://localhost:3000/aktu/2022/b.tech/cse/3year/2sem/cs.pdf.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2022/b.tech/cse/3year/2sem/cc.pdf.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2022/b.tech/cse/3year/2sem/bt.pdf.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "devops": "http://localhost:3000/aktu/2022/b.tech/cse/4year/1sem/d.pdf.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2022/b.tech/cse/4year/1sem/eh.pdf.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2022/b.tech/cse/4year/1sem/pd.pdf.pdf"
+
+              
+            },
+            "Semester 2": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2022/b.tech/cse/4year/2sem/ed.pdf.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2022/b.tech/cse/4year/2sem/im.pdf.pdf"
+            }
+          }
+        },
+        "IT": {
+          "1st Year": {
+            "1st Semester": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/m.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/p.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/c.pdf.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/chem.pdf.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/em.pdf.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2022/b.tech/it/1year/1sem/bee.pdf.pdf"
+            },
+            "2nd Semester": {
+              "mathematical -2": "http://localhost:3000/aktu/2022/b.tech/it/1year/2sem/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2022/b.tech/it/1year/2sem/chem.pdf.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2022/b.tech/it/1year/2sem/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2022/b.tech/it/1year/2sem/phy.pdf.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2022/b.tech/it/1year/2sem/dsa.pdf.pdf"
+            }
+          },
+          "2nd Year": {
+            "1st Semester": {
+              "Data structrue and algo": "http://localhost:3000/aktu/2022/b.tech/it/2year/1sem/dsa.pdf.pdf",
+              "web programing": "http://localhost:3000/aktu/2022/b.tech/it/2year/1sem/wp.pdf.pdf",
+              "Digital Logic Design": "http://localhost:3000/aktu/2022/b.tech/it/2year/1sem/dld.pdf.pdf",
+              "Computer Organization": "http://localhost:3000/aktu/2022/b.tech/it/2year/1sem/co.pdf.pdf",
+              "Operating Systems": "http://localhost:3000/aktu/2022/b.tech/it/2year/1sem/os.pdf.pdf"
+            },
+            "2nd Semester": {
+              "data communication system":"http://localhost:3000/aktu/2022/b.tech/it/2year/2sem/dcs.pdf.pdf",
+              "Database Management Systems":"http://localhost:3000/aktu/2022/b.tech/it/2year/2sem/dbms.pdf",
+               "Computer Networks":"http://localhost:3000/aktu/2022/b.tech/it/2year/2sem/cn.pdf.pdf",
+               "Software Engineering":"http://localhost:3000/aktu/2022/b.tech/it/2year/2sem/se.pdf.pdf"
+            }
+          },
+          "3rd Year": {
+            "1st Semester": {
+              "mobile application devlopment ": "http://localhost:3000/aktu/2022/b.tech/it/3year/1sem/mad.pdf",
+              "Artificial Intelligence": "http://localhost:3000/aktu/2022/b.tech/it/3year/1sem/ai.pdf",
+              "Cloud Computing": "http://localhost:3000/aktu/2022/b.tech/it/3year/1sem/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2022/b.tech/it/3year/1sem/cs.pdf",
+              "IOT": "http://localhost:3000/aktu/2022/b.tech/it/3year/1sem/iot.pdf"
+            },
+            "2nd Semester": {
+              "data science and analytics": "http://localhost:3000/aktu/2022/b.tech/it/3year/2sem/dm.pdf",
+              "Blockchain Technology": "http://localhost:3000/aktu/2022/b.tech/it/3year/2sem/bt.pdf",
+              "devops": "http://localhost:3000/aktu/2022/b.tech/it/3year/2sem/d.pdf",
+              "digital markting": "http://localhost:3000/aktu/2022/b.tech/it/3year/2sem/dm.pdf",
+              "Full Stack Development": "http://localhost:3000/aktu/2022/b.tech/it/3year/2sem/fs.pdf"
+            }
+          },
+          "4th Year": {
+            "1st Semester": {
+              "devops": "http://localhost:3000/aktu/2022/b.tech/it/4year/1sem/d.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2022/b.tech/it/4year/1sem/eh.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2022/b.tech/it/4year/1sem/pdc.pdf"
+
+            },
+            "2nd Semester": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2022/b.tech/it/4year/2sem/ed.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2022/b.tech/it/4year/2sem/im.pdf"
+            }
+          }
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+             "Mathematics 1" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/math.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/phy.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/c.pdf.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/chem.pdf.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/em.pdf.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2022/b.tech/ece/1year/1sem/bee.pdf.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/chem.pdf.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/phy.pdf.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/dsa.pdf.pdf"
+            }
+            },
+            "2nd Year": {
+            "Semester 1": {
+              "signals and system": "http://localhost:3000/aktu/2022/b.tech/ece/2year/1sem/ss.pdf.pdf",
+              "network theory": "http://localhost:3000/aktu/2022/b.tech/ece/2year/2sem/nt.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2022/b.tech/ece/2year/1sem/de.pdf.pdf",
+              
+              "Data Structures and programing " : "http://localhost:3000/aktu/2022/b.tech/ece/2year/1sem/dsa.pdf.pdf",
+              "electronic device and circuit": "http://localhost:3000/aktu/2022/b.tech/ece/2year/1sem/edc.pdf.pdf"
+            },
+            "Semester 2": {
+              "control system": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/cs.pdf.pdf",
+              "electromagnetic theory": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/et.pdf.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/mm.pdf.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2022/b.tech/ece/1year/2sem/ac.pdf.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "DSP": "http://localhost:3000/aktu/2022/b.tech/ece/3year/1sem/dsp.pdf.pdf",
+              "VLSI": "http://localhost:3000/aktu/2022/b.tech/ece/3year/1sem/vlsi.pdf.pdf",
+              "embedded system": "http://localhost:3000/aktu/2022/b.tech/ece/3year/1sem/es.pdf.pdf",
+              "antennas and wave propgation": "http://localhost:3000/aktu/2022/b.tech/ece/3year/1sem/awp.pdf.pdf"
+            },
+            "Semester 2": {
+              "wireless comunnication": "http://localhost:3000/aktu/2022/b.tech/ece/3year/2sem/wc.pdf.pdf",
+              "IOT": "http://localhost:3000/aktu/2022/b.tech/ece/3year/2sem/iot.pdf.pdf",
+              "optical fiber comunication": "http://localhost:3000/aktu/2022/b.tech/ece/3year/2sem/ofc.pdf.pdf",
+              "biomedical electronics": "http://localhost:3000/aktu/2022/b.tech/ece/3year/2sem/be.pdf.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "specialization in robotics": "http://localhost:3000/aktu/2022/b.tech/ece/4year/1sem/sr.pdf.pdf",
+              "radar system": "http://localhost:3000/aktu/2022/b.tech/ece/4year/1sem/rs.pdf.pdf"
+             
+            },
+            "Semester 2": {
+              "specialization in robotics": "http://localhost:3000/aktu/2022/b.tech/ece/4year/2sem/sr.pdf.pdf",
+              "radar system": "http://localhost:3000/aktu/2022/b.tech/ece/4year/2sem/rs.pdf.pdf"
+            }
+          }
+            
+          
+        },
+        "mechanical": {
+          "1st Year": {
+           "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/math.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/phy.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/c.pdf.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/chem.pdf.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/em.pdf.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2022/b.tech/mechanical/1year/1sem/bee.pdf.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2022/b.tech/mechanical/1year/2sem/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2022/b.tech/mechanical/1year/2sem/chem.pdf.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2022/b.tech/mechanical/1year/2sem/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2022/b.tech/mechanical/1year/2sem/phy.pdf.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2022/b.tech/mechanical/1year/2sem/dsa.pdf.pdf"
+            }
+          },
+          "2nd Year": {
+           "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/1sem/t.pdf.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/1sem/fm.pdf.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/1sem/sm.pdf.pdf",
+              "manufacturing processes": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/1sem/mp.pdf.pdf",
+              "engeniring materials": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/1sem/em.pdf.pdf"
+            },
+            "Semester 2": {
+              "kinetics of machine": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/2sem/km.pdf.pdf",
+              "heat and mass transfer": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/2sem/hmt.pdf.pdf",
+              "internal combination engines": "http://localhost:3000/aktu/2022/b.tech/mechanical/2year/2sem/ice.pdf.pdf"
+            }
+          },
+          "3rd Year": {
+           "Semester 1": {
+              "dynamics of machine": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/1sem/dynamic.pdf.pdf",
+              " Design of machine elements": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/1sem/dme.pdf.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/1sem/mt.pdf.pdf"
+            },
+            "Semester 2": {
+              "robicts": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/2sem/r.pdf.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/2sem/ie.pdf.pdf",
+              "cad": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/2sem/cad.pdf.pdf",
+              "finite element analyysic": "http://localhost:3000/aktu/2022/b.tech/mechanical/3year/2sem/fea.pdf.pdf"
+            }
+          },
+          "4th Year": {
+           "Semester 1": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2022/b.tech/mechanical/4year/1sem/aath.pdf.pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2022/b.tech/mechanical/4year/1sem/rath.pdf.pdf",
+              "final year project": ""
+            },
+            "Semester 2": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2022/b.tech/mechanical/4year/2sem/a.pdf.pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2022/b.tech/mechanical/4year/2sem/r.pdf.pdf",
+              "final year project": ""
+            }
+          }
+        }
+      },
+      "M.Tech":{
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/mtech/cse/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2022/mtech/cse/1year/sem2/em.pdf.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/da.pdf.pdf",
+              "theory of computation": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/tc.pdf.pdf",
+              "web technology": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/se.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/ai.pdf.pdf",
+              "probability and ststics": "http://localhost:3000/aktu/2022/mtech/cse/2year/sem2/ps.pdf.pdf"
+            }
+          }
+          
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/mtech/ece/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem1/bee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem2/bee.pdf.pdf",
+              "DSA(c++)": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem2/dsa(c++).pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2022/mtech/ece/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+            "Semester 1": {
+              "electronic device and circuit": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem1/ed.pdf.pdf",
+              "signals and system": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem1/ss.pdf.pdf",
+              "network anaysis": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem1/na.pdf.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem1/ac.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem1/de.pdf.pdf"
+            },
+            "Semester 2": {
+              "analog comunication": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem2/ac.pdf.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem2/mm.pdf.pdf",
+              "control system": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem2/cs.pdf.pdf",
+              "vlsl design": "http://localhost:3000/aktu/2022/mtech/ece/2year/sem2/vlsi.pdf.pdf"
+          }
+        }
+          
+        },
+        "it": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/mtech/it/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2022/mtech/it/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2022/mtech/it/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2022/mtech/it/1year/sem1/bee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2022/mtech/it/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2022/mtech/it/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2022/mtech/it/1year/sem2/bee.pdf.pdf",
+              "DSA(JAVA)": "http://localhost:3000/aktu/2022/mtech/it/1year/sem2/dsa(java).pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2022/mtech/it/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+         "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2022/mtech/it/2year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/daa.pdf.pdf",
+              "theory of computation": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/tc.pdf.pdf",
+              "web technology": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/se.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/ai.pdf.pdf",
+              "probability and ststics": "http://localhost:3000/aktu/2022/mtech/it/2year/sem2/ps.pdf.pdf"
+            }
+          }
+        
+        },
+        "mechanical": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem2/bee.pdf.pdf",
+              "DSA(c++)": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem2/dsa(c++).pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem2/em.pdf.pdf",
+              "manufactring materials": "http://localhost:3000/aktu/2022/mtech/mechanical/1year/sem2/mm.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+            "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem1/t.pdf.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem1/fm.pdf.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem1/sm.pdf.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem1/mt.pdf.pdf",
+              "material science": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem1/ms.pdf.pdf"
+            },
+            "Semester 2": {
+              "heat transfer": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem2/ht.pdf.pdf",
+              "machine design": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem2/md.pdf.pdf",
+              "dynamic of machinery": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem2/dm.pdf.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem2/ie.pdf.pdf",
+              "mechatronics": "http://localhost:3000/aktu/2022/mtech/mechanical/2year/sem2/m.pdf.pdf"
+            }
+          }
+        }
+      
+        
+      },
+      "BCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1": "http://localhost:3000/aktu/2022/bca/1year/1sem/math.pdf",
+              "programing in c": "http://localhost:3000/aktu/2022/bca/1year/1sem/c.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2022/bca/1year/1sem/de.pdf",
+              "fundamental of computer": "http://localhost:3000/aktu/2022/bca/1year/1sem/fc.pdf"
+            },
+            "Semester 2": {
+              "mathematics -2": "http://localhost:3000/aktu/2022/bca/1year/2sem/math.pdf",
+              "dsa": "http://localhost:3000/aktu/2022/bca/1year/2sem/dsa.pdf",
+              "DBMS": "http://localhost:3000/aktu/2022/bca/1year/2sem/dbms.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2022/bca/1year/2sem/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2022/bca/1year/2sem/os.pdf"
+            }
+
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2022/bca/2year/1sem/cn.pdf",
+              "web devlopment": "http://localhost:3000/aktu/2022/bca/2year/1sem/wt.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2022/bca/2year/1sem/se.pdf",
+              "phython programing": "http://localhost:3000/aktu/2022/bca/2year/1sem/py.pdf"
+            },
+            "Semester 2": {
+              "java": "http://localhost:3000/aktu/2022/bca/2year/2sem/java.pdf",
+              "Computer grapic": "http://localhost:3000/aktu/2022/bca/2year/2sem/cg.pdf",
+              "Ai": "http://localhost:3000/aktu/2022/bca/2year/2sem/ai.pdf",
+              "Cloud computing": "http://localhost:3000/aktu/2022/bca/2year/2sem/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2022/bca/2year/2sem/cs.pdf"
+            }
+
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "mobile app devlopment": "http://localhost:3000/aktu/2022/bca/3year/1sem/mad.pdf",
+              "big data analytics": "http://localhost:3000/aktu/2022/bca/3year/1sem/bda.pdf",
+              "iot": "http://localhost:3000/aktu/2022/bca/3year/1sem/iot.pdf",
+              "blockchain technologhy": "http://localhost:3000/aktu/2022/bca/3year/1sem/bt.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2022/bca/3year/1sem/dm.pdf"
+            },
+            "Semester 2": {
+              "machine learning": "http://localhost:3000/aktu/2022/bca/3year/2sem/ml.pdf",
+              "data science": "http://localhost:3000/aktu/2022/bca/3year/2sem/ds.pdf",
+              "devops": "http://localhost:3000/aktu/2022/bca/3year/2sem/devop.pdf"
+              }
+          } 
+        }
+      },
+      "MCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "mathematical foundation for computer science": "http://localhost:3000/aktu/2022/mca/1year/1sem/mfcs.pdf",
+              "programing in  c": "http://localhost:3000/aktu/2022/mca/1year/1sem/c.pdf",
+              "dbms": "http://localhost:3000/aktu/2022/mca/1year/1sem/dbms.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2022/mca/1year/1sem/coa.pdf"
+            },
+            "Semester 2": {
+              "DSA": "http://localhost:3000/aktu/2022/mca/1year/2sem/dsa.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2022/mca/1year/2sem/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2022/mca/1year/2sem/os.pdf",
+              "Computer network": "http://localhost:3000/aktu/2022/mca/1year/2sem/cn.pdf",
+              "Cweb tecnology": "http://localhost:3000/aktu/2022/mca/1year/2sem/wt.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "design and analysic of algo": "http://localhost:3000/aktu/2022/mca/2year/1sem/daa.pdf",
+              "Ai": "http://localhost:3000/aktu/2022/mca/2year/1sem/ai.pdf",
+              "mobile computing": "http://localhost:3000/aktu/2022/mca/2year/1sem/mc.pdf",
+              "cloud security": "http://localhost:3000/aktu/2022/mca/2year/1sem/cs.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2022/mca/2year/1sem/cc1.pdf"
+            },
+            "Semester 2": {
+              "big data analytics": "http://localhost:3000/aktu/2022/mca/2year/2sem/bda.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2022/mca/2year/2sem/bct.pdf",
+              "IOT": "http://localhost:3000/aktu/2022/mca/2year/2sem/iot.pdf",
+              "devops": "http://localhost:3000/aktu/2022/mca/2year/2sem/devop.pdf"
+            }
+          }
+          
+        }
+      },
+      "bba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "principle of management": "http://localhost:3000/aktu/2022/bba/1year/1sem/pm.pdf",
+              "financial Accounting": "http://localhost:3000/aktu/2022/bba/1year/1sem/fa.pdf",
+              "microeconomics for business": "http://localhost:3000/aktu/2022/bba/1year/1sem/mb.pdf",
+              "business mathematics": "http://localhost:3000/aktu/2022/bba/1year/1sem/bm.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2022/bba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "organization behaviour": "http://localhost:3000/aktu/2022/bba/1year/2sem/ob.pdf",
+              "business law": "http://localhost:3000/aktu/2022/bba/1year/2sem/bl.pdf",
+              "marketing managment": "http://localhost:3000/aktu/2022/bba/1year/2sem/mm.pdf",
+              "cost accounting": "http://localhost:3000/aktu/2022/bba/1year/2sem/ca.pdf",
+              "quantative technology for business": "http://localhost:3000/aktu/2022/bba/1year/2sem/qtb.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "human recorse mangment": "http://localhost:3000/aktu/2022/bba/2year/1sem/hrm.pdf",
+              "financial managment": "http://localhost:3000/aktu/2022/bba/2year/1sem/fm.pdf",
+              "consumer managment": "http://localhost:3000/aktu/2022/bba/2year/1sem/cm.pdf",
+              "MIS": "http://localhost:3000/aktu/2022/bba/2year/1sem/mis.pdf",
+              "business resarch method": "http://localhost:3000/aktu/2022/bba/2year/1sem/brm.pdf"
+            },
+            "Semester 2": {
+              "operation managment": "http://localhost:3000/aktu/2022/bba/2year/2sem/om.pdf",
+              "international business": "http://localhost:3000/aktu/2022/bba/2year/2sem/ib.pdf",
+              "banking and insuransce": "http://localhost:3000/aktu/2022/bba/2year/2sem/bi.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2022/bba/2year/2sem/dm.pdf",
+              "Ce-commerce": "http://localhost:3000/aktu/2022/bba/2year/2sem/ec.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Strageic managment ": "http://localhost:3000/aktu/2022/bba/3year/1sem/sm.pdf",
+              "financial marketing": "http://localhost:3000/aktu/2022/bba/3year/1sem/fm.pdf",
+              "sales and distributing mangment": "http://localhost:3000/aktu/2022/bba/3year/1sem/sd.pdf",
+              "taxation for business": "http://localhost:3000/aktu/2022/bba/3year/1sem/tb.pdf",
+              "business analytics": "http://localhost:3000/aktu/2022/bba/3year/1sem/ba.pdf"
+            },
+            "Semester 2": {
+              "leadership and change mangment": "http://localhost:3000/aktu/2022/bba/3year/2sem/lcm.pdf",
+              "investment and portfolio mangment": "http://localhost:3000/aktu/2022/bba/3year/2sem/ipm.pdf",
+              "retail mangment": "http://localhost:3000/aktu/2022/bba/3year/2sem/rm.pdf",
+              "corporate governance": "http://localhost:3000/aktu/2022/bba/3year/2sem/cg.pdf",
+              "logistics and supply chain mangment": "http://localhost:3000/aktu/2022/bba/3year/2sem/lscm.pdf"
+            }
+          }
+          
+        }
+      },
+      "Mba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "managerial economics": "http://localhost:3000/aktu/2022/mba/1year/1sem/me.pdf",
+              "finacial Accunting and reporting": "http://localhost:3000/aktu/2022/mba/1year/1sem/far.pdf",
+              "organization behaviour": "http://localhost:3000/aktu/2022/mba/1year/1sem/ob.pdf",
+              "margeting managment": "http://localhost:3000/aktu/2022/mba/1year/1sem/mm.pdf",
+              "quantative methods for business": "http://localhost:3000/aktu/2022/mba/1year/1sem/qmb.pdf",
+              "business law and ethics": "http://localhost:3000/aktu/2022/mba/1year/1sem/ble.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2022/mba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "financial manangment": "http://localhost:3000/aktu/2022/mba/1year/2sem/fm.pdf",
+              "human resourse managment": "http://localhost:3000/aktu/2022/mba/1year/2sem/hrm.pdf",
+              "opertion and supply chain mangment": "http://localhost:3000/aktu/2022/mba/1year/2sem/oscm.pdf",
+              "reserach methodology": "http://localhost:3000/aktu/2022/mba/1year/2sem/rm.pdf",
+              "business analytics": "http://localhost:3000/aktu/2022/mba/1year/2sem/ba.pdf",
+              "strtegics managment": "http://localhost:3000/aktu/2022/mba/1year/2sem/sm.pdf",
+              "corporate social responsibility": "http://localhost:3000/aktu/2022/mba/1year/1sem/crs.pdf",
+              "enterprenurship and innovation mangment": "http://localhost:3000/aktu/2022/mba/1year/1sem/eim.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "business policy and competitive strategy": "http://localhost:3000/aktu/2022/mba/2year/1sem/ble.pdf",
+              "leadrship and charge managment": "http://localhost:3000/aktu/2022/mba/2year/1sem/lcm.pdf",
+              "international business and trade": "http://localhost:3000/aktu/2022/mba/2year/1sem/ibt.pdf"
+            },
+            "Semester 2": {
+              "corporate governance and business ethics": "http://localhost:3000/aktu/2022/mba/2year/2sem/cgbe.pdf",
+              "negotatiation and conflict mangment": "http://localhost:3000/aktu/2022/mba/2year/2sem/ncm.pdf",
+              "emrgening trends in bussiness": "http://localhost:3000/aktu/2022/mba/2year/2sem/etb.pdf"
+            }
+          }
+          
+        }
+      }
+    
+  },
+  "2023": {
+      "B.Tech": {
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/math.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/phy.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/c.pdf.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/em.pdf.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2023/btech/cse/1year/sem1/bee.pdf.pdf"
+              
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2023/btech/cse/1year/sem2/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2023/btech/cse/1year/sem2/chem.pdf.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2023/btech/cse/1year/sem2/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2023/btech/cse/1year/sem2/phy.pdf.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2023/btech/cse/1year/sem2/dsa.pdf.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Data Structures": "http://localhost:3000/aktu/2023/btech/cse/2year/sem1/dsa.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2023/btech/cse/2year/sem1/java.pdf.pdf",
+              "Discrete Mathematics": "http://localhost:3000/aktu/2023/btech/cse/2year/sem1/dm.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2023/btech/cse/2year/sem1/os.pdf.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2023/btech/cse/2year/sem1/cso.pdf.pdf"
+            },
+            "Semester 2": {
+              "DBMS": "http://localhost:3000/aktu/2023/btech/cse/2year/sem2/dbms.pdf",
+              "Design and Analysis of Algorithms": "http://localhost:3000/aktu/2023/btech/cse/2year/sem2/da.pdf.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2023/btech/cse/2year/sem2/SE.pdf.pdf",
+              "probality and satics": "http://localhost:3000/aktu/2023/btech/cse/2year/sem2/PS.pdf.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2023/btech/cse/2year/sem2/mm.pdf.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2023/btech/cse/3year/sem1/cn.pdf",
+              "Web Technologies": "http://localhost:3000/aktu/2023/btech/cse/3year/sem1/wt.pdf",
+              "AI": "http://localhost:3000/aktu/2023/btech/cse/3year/sem1/ai.pdf",
+              "IOT": "http://localhost:3000/aktu/2023/btech/cse/3year/sem1/iot.pdf"
+            },
+            "Semester 2": {
+              "Cyber Security": "http://localhost:3000/aktu/2023/btech/cse/3year/sem2/cs.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2023/btech/cse/3year/sem2/cc.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2023/btech/cse/3year/sem2/bt.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "devops": "http://localhost:3000/aktu/2023/btech/cse/4year/sem1/d.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2023/btech/cse/4year/sem1/eh.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2023/btech/cse/4year/sem1/pd.pdf"
+
+              
+            },
+            "Semester 2": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2023/btech/cse/4year/sem2/ed.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2023/btech/cse/4year/sem2/im.pdf"
+            }
+          }
+        },
+        "IT": {
+          "1st Year": {
+            "1st Semester": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2023/btech/it/1year/sem1/bee.pdf"
+            },
+            "2nd Semester": {
+              "mathematical -2": "http://localhost:3000/aktu/2023/btech/it/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2023/btech/it/1year/sem2/em.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2023/btech/it/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2023/btech/it/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2023/btech/it/1year/sem2/dsa.pdf"
+            }
+          },
+          "2nd Year": {
+            "1st Semester": {
+              "Data structrue and algo": "http://localhost:3000/aktu/2023/btech/it/2year/sem1/dsa.pdf",
+              "web programing": "http://localhost:3000/aktu/2023/btech/it/2year/sem1/wp.pdf",
+              "Digital Logic Design": "http://localhost:3000/aktu/2023/btech/it/2year/sem1/dld.pdf",
+              "Computer Organization": "http://localhost:3000/aktu/2023/btech/it/2year/sem1/co.pdf",
+              "Operating Systems": "http://localhost:3000/aktu/2023/btech/it/2year/sem1/os.pdf"
+            },
+            "2nd Semester": {
+              "data communication system":"http://localhost:3000/aktu/2023/btech/it/2year/sem2/dc.pdf",
+              "Database Management Systems":"http://localhost:3000/aktu/2023/btech/it/2year/sem2/dbms.pdf",
+               "Computer Networks":"http://localhost:3000/aktu/2023/btech/it/2year/sem2/cn.pdf",
+               "Software Engineering":"http://localhost:3000/aktu/2023/btech/it/2year/sem2/se.pdf"
+            }
+          },
+          "3rd Year": {
+            "1st Semester": {
+              "mobile application devlopment ": "http://localhost:3000/aktu/2023/btech/it/3year/sem1/mad.pdf",
+              "Artificial Intelligence": "http://localhost:3000/aktu/2023/btech/it/3year/sem1/ai.pdf",
+              "Cloud Computing": "http://localhost:3000/aktu/2023/btech/it/3year/sem1/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2023/btech/it/3year/sem1/cs.pdf",
+              "IOT": "http://localhost:3000/aktu/2023/btech/it/3year/sem1/iot.pdf"
+            },
+            "2nd Semester": {
+              "data science and analytics": "http://localhost:3000/aktu/2023/btech/it/3year/sem2/ds.pdf",
+              "Blockchain Technology": "http://localhost:3000/aktu/2023/btech/it/3year/sem2/bt.pdf",
+              "devops": "http://localhost:3000/aktu/2023/btech/it/3year/sem2/d.pdf",
+              "digital markting": "http://localhost:3000/aktu/2023/btech/it/3year/sem2/dm.pdf",
+              "Full Stack Development": "http://localhost:3000/aktu/2023/btech/it/3year/sem2/fsd.pdf"
+            }
+          },
+          "4th Year": {
+            "1st Semester": {
+              "devops": "http://localhost:3000/aktu/2023/btech/it/4year/sem1/d.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2023/btech/it/4year/sem1/eh.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2023/btech/it/4year/sem1/pdc..pdf"
+
+            },
+            "2nd Semester": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2023/btech/it/4year/sem2/ed.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2023/btech/it/4year/sem2/im.pdf"
+            }
+          }
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+             "Mathematics 1" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/math.pdf.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/phy.pdf.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/chem.pdf.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2023/btech/ece/1year/sem1/bee.pdf.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2023/btech/ece/1year/sem2/math.pdf.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2023/btech/ece/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2023/btech/ece/1year/sem2/bme.pdf.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2023/btech/ece/1year/sem2/phy.pdf.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2023/btech/ece/1year/sem2/dsa.pdf"
+            }
+            },
+            "2nd Year": {
+            "Semester 1": {
+              "signals and system": "http://localhost:3000/aktu/2023/btech/ece/2year/sem1/ss.pdf",
+              "network theory": "http://localhost:3000/aktu/2023/btech/ece/2year/sem1/nt.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2023/btech/ece/2year/sem1/de.pdf",
+              "Data Structures and programing " : "http://localhost:3000/aktu/2023/btech/ece/2year/sem1/dsa.pdf",
+              "electronic device and circuit": "http://localhost:3000/aktu/2023/btech/ece/2year/sem1/edc.pdf"
+            },
+            "Semester 2": {
+              "control system": "http://localhost:3000/aktu/2023/btech/ece/2year/sem2/cs.pdf",
+              "electromagnetic theory": "http://localhost:3000/aktu/2023/btech/ece/2year/sem2/et.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2023/btech/ece/2year/sem2/mm.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2023/btech/ece/2year/sem2/ac.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "DSP": "http://localhost:3000/aktu/2023/btech/ece/3year/sem1/dsp.pdf",
+              "VLSI": "http://localhost:3000/aktu/2023/btech/ece/3year/sem1/vlsi.pdf",
+              "embedded system": "http://localhost:3000/aktu/2023/btech/ece/3year/sem1/es.pdf",
+              "antennas and wave propgation": "http://localhost:3000/aktu/2023/btech/ece/3year/sem1/awp.pdf"
+            },
+            "Semester 2": {
+              "wireless comunnication": "http://localhost:3000/aktu/2023/btech/ece/3year/sem2/wc.pdf",
+              "IOT": "http://localhost:3000/aktu/2023/btech/ece/3year/sem2/iot.pdf",
+              "optical fiber comunication": "http://localhost:3000/aktu/2023/btech/ece/3year/sem2/ofc.pdf",
+              "biomedical electronics": "http://localhost:3000/aktu/2023/btech/ece/3year/sem2/be.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "specialization in robotics": "http://localhost:3000/aktu/2023/btech/ece/4year/sem1/sr.pdf",
+              "radar system": "http://localhost:3000/aktu/2023/btech/ece/4year/sem1/rs.pdf"
+             
+            },
+            "Semester 2": {
+              "specialization in robotics": "http://localhost:3000/aktu/2023/btech/ece/4year/sem2/sr.pdf",
+              "radar system": "http://localhost:3000/aktu/2023/btech/ece/4year/sem2/rs.pdf"
+            }
+          
+            
+          }
+        },
+        "mechanical": {
+          "1st Year": {
+           "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2023/btech/mechanical/1year/sem1/bee.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2023/btech/mechanical/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2023/btech/mechanical/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2023/btech/mechanical/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2023/btech/mechanical/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2023/btech/mechanical/1year/sem2/dsa.pdf"
+            }
+          },
+          "2nd Year": {
+           "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem1/t.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem1/fm.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem1/sm.pdf",
+              "manufacturing processes": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem1/me.pdf",
+              "engeniring materials": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem1/em.pdf"
+            },
+            "Semester 2": {
+              "kinetics of machine": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem2/km.pdf",
+              "heat and mass transfer": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem2/hmt.pdf",
+              "internal combination engines": "http://localhost:3000/aktu/2023/btech/mechanical/2year/sem2/ice.pdf"
+            }
+          },
+          "3rd Year": {
+           "Semester 1": {
+              "dynamics of machine": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem1/dm.pdf",
+              " Design of machine elements": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem1/dme.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem1/mt.pdf"
+            },
+            "Semester 2": {
+              "robicts": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem2/r.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem2/ie.pdf",
+              "cad": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem2/cad.pdf",
+              "finite element analyysic": "http://localhost:3000/aktu/2023/btech/mechanical/3year/sem2/fea.pdf"
+            }
+          },
+          "4th Year": {
+           "Semester 1": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2023/btech/mechanical/4year/sem1/am.pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2023/btech/mechanical/4year/sem1/re.pdf",
+              "final year project": "//"
+            },
+            "Semester 2": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2023/btech/mechanical/4year/sem2/am.pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2023/btech/mechanical/4year/sem2/re.pdf",
+              "final year project": "//"
+            }
+          }
+        }
+      },
+      "M.Tech":{
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/mtech/cse/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem2/beee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2023/mtech/cse/1year/sem2/em.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem2/da.pdf.pdf",
+              "theory of computation": "http://localhost",
+              "web technology": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem2/se.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem2/ai.pdf.pdf",
+              "probability and ststics": "http://localhost:3000/aktu/2023/mtech/cse/2year/sem2/ps.pdf.pdf"
+            }
+          }
+          
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/mtech/ece/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enginering": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2023/mtech/ece/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+            "Semester 1": {
+              "electronic device and circuit": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem1/edc.pdf.pdf",
+              "signals and system": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem1/ss.pdf.pdf",
+              "network anaysis": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem1/na.pdf.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem1/ac.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem1/de.pdf.pdf"
+            },
+            "Semester 2": {
+              "analog comunication": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem2/ac.pdf.pdf",
+              "microprocessors and microcontroler": "http:",
+              "control system": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem2/cs.pdf.pdf",
+              "vlsl design": "http://localhost:3000/aktu/2023/mtech/ece/2year/sem2/vlsi.pdf.pdf"
+          }
+        }
+          
+        },
+        "it": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/mtech/it/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2023/mtech/it/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2023/mtech/it/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2023/mtech/it/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2023/mtech/it/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2023/mtech/it/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2023/mtech/it/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2023/mtech/it/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2023/mtech/it/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+         "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2023/mtech/it/2year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/daa.pdf.pdf",
+              "theory of computation": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/tc.pdf.pdf",
+              "web technology": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/se.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/ai.pdf.pdf",
+              "probability and ststics": "http://localhost:3000/aktu/2023/mtech/it/2year/sem2/ps.pdf.pdf"
+            }
+          }
+        
+        },
+        "mechanical": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem1/bee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem2/em.pdf.pdf",
+              "manufactring materials": "http://localhost:3000/aktu/2023/mtech/mechanical/1year/sem2/mm.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+            "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem1/t.pdf.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem1/fm.pdf.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem1/sm.pdf.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem1/mt.pdf.pdf",
+              "material science": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem1/ms.pdf.pdf"
+            },
+            "Semester 2": {
+              "heat transfer": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem2/ht.pdf.pdf",
+              "machine design": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem2/md.pdf.pdf",
+              "dynamic of machinery": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem2/dm.pdf.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem2/ie.pdf.pdf",
+              "mechatronics": "http://localhost:3000/aktu/2023/mtech/mechanical/2year/sem2/m.pdf.pdf"
+            }
+          }
+        }
+      
+        
+      },
+      "BCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1": "http://localhost:3000/aktu/2023/bca/1year/1sem/math.pdf",
+              "programing in c": "http://localhost:3000/aktu/2023/bca/1year/1sem/c.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2023/bca/1year/1sem/de.pdf",
+              "fundamental of computer": "http://localhost:3000/aktu/2023/bca/1year/1sem/fc.pdf"
+            },
+            "Semester 2": {
+              "mathematics -2": "http://localhost:3000/aktu/2023/bca/1year/2sem/math.pdf",
+              "dsa": "http://localhost:3000/aktu/2023/bca/1year/2sem/dsa.pdf",
+              "DBMS": "http://localhost:3000/aktu/2023/bca/1year/2sem/dbms.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2023/bca/1year/2sem/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2023/bca/1year/2sem/os.pdf"
+            }
+
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2023/bca/2year/1sem/cn.pdf",
+              "web devlopment": "http://localhost:3000/aktu/2023/bca/2year/1sem/wd.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2023/bca/2year/1sem/se.pdf",
+              "phython programing": "http://localhost:3000/aktu/2023/bca/2year/1sem/pp.pdf"
+            },
+            "Semester 2": {
+              "java": "http://localhost:3000/aktu/2023/bca/2year/2sem/java.pdf",
+              "Computer grapic": "http://localhost:3000/aktu/2023/bca/2year/2sem/cg.pdf",
+              "Ai": "http://localhost:3000/aktu/2023/bca/2year/2sem/ai.pdf",
+              "Cloud computing": "http://localhost:3000/aktu/2023/bca/2year/2sem/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2023/bca/2year/2sem/cs.pdf"
+            }
+
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "mobile app devlopment": "http://localhost:3000/aktu/2023/bca/3year/1sem/mad.pdf",
+              "big data analytics": "http://localhost:3000/aktu/2023/bca/3year/1sem/bda.pdf",
+              "iot": "http://localhost:3000/aktu/2023/bca/3year/1sem/iot.pdf",
+              "blockchain technologhy": "http://localhost:3000/aktu/2023/bca/3year/1sem/bt.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2023/bca/3year/1sem/dm.pdf"
+            },
+            "Semester 2": {
+              "machine learning": "http://localhost:3000/aktu/2023/bca/3year/2sem/ml.pdf",
+              "data science": "http://localhost:3000/aktu/2023/bca/3year/2sem/ds.pdf",
+              "devops": "http://localhost:3000/aktu/2023/bca/3year/2sem/dev.pdf"
+              }
+          } 
+        }
+      },
+      "MCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "mathematical foundation for computer science": "http://localhost:3000/aktu/2023/mca/1year/1sem/mfcs.pdf",
+              "programing in  c": "http://localhost:3000/aktu/2023/mca/1year/1sem/c.pdf",
+              "dbms": "http://localhost:3000/aktu/2023/mca/1year/1sem/dbms.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2023/mca/1year/1sem/coa.pdf"
+            },
+            "Semester 2": {
+              "DSA": "http://localhost:3000/aktu/2023/mca/1year/2sem/dsa.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2023/mca/1year/2sem/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2023/mca/1year/2sem/os.pdf",
+              "Computer network": "http://localhost:3000/aktu/2023/mca/1year/2sem/cn.pdf",
+              "Cweb tecnology": "http://localhost:3000/aktu/2023/mca/1year/2sem/wt.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "design and analysic of algo": "http://localhost:3000/aktu/2023/mca/2year/1sem/daa.pdf",
+              "Ai": "http://localhost:3000/aktu/2023/mca/2year/1sem/ai.pdf",
+              "mobile computing": "http://localhost:3000/aktu/2023/mca/2year/1sem/mc.pdf",
+              "cloud security": "http://localhost:3000/aktu/2023/mca/2year/1sem/cs.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2023/mca/2year/1sem/cc.pdf"
+            },
+            "Semester 2": {
+              "big data analytics": "http://localhost:3000/aktu/2023/mca/2year/2sem/bda.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2023/mca/2year/2sem/bct.pdf",
+              "IOT": "http://localhost:3000/aktu/2023/mca/2year/2sem/iot.pdf",
+              "devops": "http://localhost:3000/aktu/2023/mca/2year/2sem/dev.pdf"
+            }
+          }
+          
+        }
+      },
+      "bba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "principle of management": "http://localhost:3000/aktu/2023/bba/1year/1sem/pm.pdf",
+              "financial Accounting": "http://localhost:3000/aktu/2023/bba/1year/1sem/fm.pdf",
+              "microeconomics for business": "http://localhost:3000/aktu/2023/bba/1year/1sem/mb.pdf",
+              "business mathematics": "http://localhost:3000/aktu/2023/bba/1year/1sem/bm.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2023/bba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "organization behaviour": "http://localhost:3000/aktu/2023/bba/1year/2sem/ob.pdf",
+              "business law": "http://localhost:3000/aktu/2023/bba/1year/2sem/bl.pdf",
+              "marketing managment": "http://localhost:3000/aktu/2023/bba/1year/2sem/mm.pdf",
+              "cost accounting": "http://localhost:3000/aktu/2023/bba/1year/2sem/ca.pdf",
+              "quantative technology for business": "http://localhost:3000/aktu/2023/bba/1year/2sem/qtb.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "human recorse mangment": "http://localhost:3000/aktu/2023/bba/2year/1sem/hrm.pdf",
+              "financial managment": "http://localhost:3000/aktu/2023/bba/2year/1sem/fm.pdf",
+              "consumer managment": "http://localhost:3000/aktu/2023/bba/2year/1sem/cm.pdf",
+              "MIS": "http://localhost:3000/aktu/2023/bba/2year/1sem/mis.pdf",
+              "business resarch method": "http://localhost:3000/aktu/2023/bba/2year/1sem/brm.pdf"
+            },
+            "Semester 2": {
+              "operation managment": "http://localhost:3000/aktu/2023/bba/2year/2sem/om.pdf",
+              "international business": "http://localhost:3000/aktu/2023/bba/2year/2sem/ib.pdf",
+              "banking and insuransce": "http://localhost:3000/aktu/2023/bba/2year/2sem/bie.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2023/bba/2year/2sem/dm.pdf",
+              "Ce-commerce": "http://localhost:3000/aktu/2023/bba/1year/2sem/e-commerce.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Strageic managment ": "http://localhost:3000/aktu/2023/bba/3year/1sem/sm.pdf",
+              "financial marketing": "http://localhost:3000/aktu/2023/bba/3year/1sem/fm.pdf",
+              "sales and distributing mangment": "http://localhost:3000/aktu/2023/bba/3year/1sem/sdm.pdf",
+              "taxation for business": "http://localhost:3000/aktu/2023/bba/3year/1sem/tb.pdf",
+              "business analytics": "http://localhost:3000/aktu/2023/bba/3year/1sem/ba.pdf"
+            },
+            "Semester 2": {
+              "leadership and change mangment": "http://localhost:3000/aktu/2023/bba/3year/2sem/lcm.pdf",
+              "investment and portfolio mangment": "http://localhost:3000/aktu/2023/bba/3year/2sem/ipm.pdf",
+              "retail mangment": "http://localhost:3000/aktu/2023/bba/3year/2sem/rm.pdf",
+              "corporate governance": "http://localhost:3000/aktu/2023/bba/3year/2sem/cg.pdf",
+              "logistics and supply chain mangment": "http://localhost:3000/aktu/2023/bba/3year/2sem/lsc.pdf"
+            }
+          }
+          
+        }
+      },
+      "Mba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "managerial economics": "http://localhost:3000/aktu/2023/mba/1year/1sem/me.pdf",
+              "finacial Accunting and reporting": "http://localhost:3000/aktu/2023/mba/1year/1sem/far.pdf",
+              "organization behaviour": "http://localhost:3000/aktu/2023/mba/1year/1sem/ob.pdf",
+              "margeting managment": "http://localhost:3000/aktu/2023/mba/1year/1sem/mm.pdf",
+              "quantative methods for business": "http://localhost:3000/aktu/2023/mba/1year/1sem/qmb.pdf",
+              "business law and ethics": "http://localhost:3000/aktu/2023/mba/1year/1sem/ble.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2023/mba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "financial manangment": "http://localhost:3000/aktu/2023/mba/1year/2sem/fm.pdf",
+              "human resourse managment": "http://localhost:3000/aktu/2023/mba/1year/2sem/hrm.pdf",
+              "opertion and supply chain mangment": "http://localhost:3000/aktu/2023/mba/1year/2sem/osm.pdf",
+              "reserach methodology": "http://localhost:3000/aktu/2023/mba/1year/2sem/rm.pdf",
+              "business analytics": "http://localhost:3000/aktu/2023/mba/1year/2sem/ba.pdf",
+              "strtegics managment": "http://localhost:3000/aktu/2023/mba/1year/2sem/sm.pdf",
+              "corporate social responsibility": "http://localhost:3000/aktu/2023/mba/1year/2sem/csr.pdf",
+              "enterprenurship and innovation mangment": "http://localhost:3000/aktu/2023/mba/1year/2sem/eim.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "business policy and competitive strategy": "http://localhost:3000/aktu/2023/mba/2year/1sem/bpc.pdf",
+              "leadrship and charge managment": "http://localhost:3000/aktu/2023/mba/2year/1sem/lcm.pdf",
+              "international business and trade": "http://localhost:3000/aktu/2023/mba/2year/1sem/ibt.pdf"
+            },
+            "Semester 2": {
+              "corporate governance and business ethics": "http://localhost:3000/aktu/2023/mba/2year/2sem/cgt.pdf",
+              "negotatiation and conflict mangment": "http://localhost:3000/aktu/2023/mba/2year/2sem/ncm.pdf",
+              "emrgening trends in bussiness": "http://localhost:3000/aktu/2023/mba/2year/2sem/etb.pdf"
+            }
+          }
+          
+        }
+      }
+    
+  },
+  "2024": {
+      "B.Tech": {
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2024/btech/cse/1year/sem1/bee.pdf"
+              
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2024/btech/cse/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2024/btech/cse/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2024/btech/cse/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2024/btech/cse/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2024/btech/cse/1year/sem2/dsa.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Data Structures": "http://localhost:3000/aktu/2024/btech/cse/2year/sem1/dsa.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2024/btech/cse/2year/sem1/java.pdf",
+              "Discrete Mathematics": "http://localhost:3000/aktu/2024/btech/cse/2year/sem1/dm.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2024/btech/cse/2year/sem1/os.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2024/btech/cse/2year/sem1/coa.pdf"
+            },
+            "Semester 2": {
+              "DBMS": "http://localhost:3000/aktu/2024/btech/cse/2year/sem2/dbms.pdf",
+              "Design and Analysis of Algorithms": "http://localhost:3000/aktu/2024/btech/cse/2year/sem2/da.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2024/btech/cse/2year/sem2/se.pdf",
+              "probality and satics": "http://localhost:3000/aktu/2024/btech/cse/2year/sem2/ps.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2024/btech/cse/2year/sem2/mm.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2024/btech/cse/3year/sem1/cn.pdf",
+              "Web Technologies": "http://localhost:3000/aktu/2024/btech/cse/3year/sem1/wt.pdf",
+              "AI": "http://localhost:3000/aktu/2024/btech/cse/3year/sem1/ai.pdf",
+              "IOT": "http://localhost:3000/aktu/2024/btech/cse/3year/sem1/iot.pdf"
+            },
+            "Semester 2": {
+              "Cyber Security": "http://localhost:3000/aktu/2024/btech/cse/3year/sem2/cs.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2024/btech/cse/3year/sem2/cc.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2024/btech/cse/3year/sem2/bct.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "devops": "http://localhost:3000/aktu/2024/btech/cse/4year/sem1/dev.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2024/btech/cse/4year/sem1/eh.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2024/btech/cse/4year/sem1/pdc.pdf"
+
+              
+            },
+            "Semester 2": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2024/btech/cse/4year/sem2/ed.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2024/btech/cse/4year/sem2/im.pdf"
+            }
+          }
+        },
+        "IT": {
+          "1st Year": {
+            "1st Semester": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2024/btech/it/1year/sem1/bee.pdf"
+            },
+            "2nd Semester": {
+              "mathematical -2": "http://localhost:3000/aktu/2024/btech/it/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2024/btech/it/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2024/btech/it/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2024/btech/it/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2024/btech/it/1year/sem2/dsa.pdf"
+            }
+          },
+          "2nd Year": {
+            "1st Semester": {
+              "Data structrue and algo": "http://localhost:3000/aktu/2024/btech/it/2year/sem1/dsa.pdf",
+              "web programing": "http://localhost:3000/aktu/2024/btech/it/2year/sem1/wp.pdf",
+              "Digital Logic Design": "http://localhost:3000/aktu/2024/btech/it/2year/sem1/dls.pdf",
+              "Computer Organization": "http://localhost:3000/aktu/2024/btech/it/2year/sem1/co.pdf",
+              "Operating Systems": "http://localhost:3000/aktu/2024/btech/it/2year/sem1/os.pdf"
+            },
+            "2nd Semester": {
+              "data communication system":"http://localhost:3000/aktu/2024/btech/it/2year/sem2/dcs.pdf",
+              "Database Management Systems":"http://localhost:3000/aktu/2024/btech/it/2year/sem2/dbms.pdf",
+               "Computer Networks":"http://localhost:3000/aktu/2024/btech/it/2year/sem2/cn.pdf",
+               "Software Engineering":"http://localhost:3000/aktu/2024/btech/it/2year/sem2/se.pdf"
+            }
+          },
+          "3rd Year": {
+            "1st Semester": {
+              "mobile application devlopment ": "http://localhost:3000/aktu/2024/btech/it/3year/sem1/mad.pdf",
+              "Artificial Intelligence": "http://localhost:3000/aktu/2024/btech/it/3year/sem1/ai.pdf",
+              "Cloud Computing": "http://localhost:3000/aktu/2024/btech/it/3year/sem1/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2024/btech/it/3year/sem1/cs.pdf",
+              "IOT": "ht"
+            },
+            "2nd Semester": {
+              "data science and analytics": "http://localhost:3000/aktu/2024/btech/it/3year/sem2/da.pdf",
+              "Blockchain Technology": "http://localhost:3000/aktu/2024/btech/it/3year/sem2/bt.pdf",
+              "devops": "http://localhost:3000/aktu/2024/btech/it/3year/sem2/d.pdf",
+              "digital markting": "http://localhost:3000/aktu/2024/btech/it/3year/sem2/dm.pdf",
+              "Full Stack Development": "http://localhost:3000/aktu/2024/btech/it/3year/sem2/fsd.pdf"
+            }
+          },
+          "4th Year": {
+            "1st Semester": {
+              "devops": "http://localhost:3000/aktu/2024/btech/it/year4/sem1/d.pdf",
+              "ethical hacking": "http://localhost:3000/aktu/2024/btech/it/year4/sem1/eh.pdf",
+              "parallel and distributed computing": "http://localhost:3000/aktu/2024/btech/it/year4/sem1/pdc.pdf"
+
+            },
+            "2nd Semester": {
+              "Entrepreneurship devlopment": "http://localhost:3000/aktu/2024/btech/it/year4/sem2/ed.pdf",
+              "industrial mangment": "http://localhost:3000/aktu/2024/btech/it/year4/sem2/im.pdf"
+            }
+          }
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+             "Mathematics 1" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2024/btech/ece/1year/sem1/bee.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2024/btech/ece/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2024/btech/ece/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2024/btech/ece/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2024/btech/ece/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2024/btech/ece/1year/sem2/dsa.pdf"
+
+            },
+            "2nd Year": {
+            "Semester 1": {
+              "signals and system": "http://localhost:3000/aktu/2024/btech/ece/2year/sem1/ss.pdf",
+              "network theory": "http://localhost:3000/aktu/2024/btech/ece/2year/sem1/nt.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2024/btech/ece/2year/sem1/dt.pdf",
+              "Data Structures and programing " : "http://localhost:3000/aktu/2024/btech/ece/2year/sem1/dsa.pdf",
+              "electronic device and circuit": "http://localhost:3000/aktu/2024/btech/ece/2year/sem1/edc.pdf"
+            },
+            "Semester 2": {
+              "control system": "http://localhost:3000/aktu/2024/btech/ece/2year/sem2/cs.pdf",
+              "electromagnetic theory": "http://localhost:3000/aktu/2024/btech/ece/2year/sem2/et.pdf",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2024/btech/ece/2year/sem2/mm.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2024/btech/ece/2year/sem2/ac.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "DSP": "http://localhost:3000/aktu/2024/btech/ece/3year/sem1/dsp.pdf",
+              "VLSI": "http://localhost:3000/aktu/2024/btech/ece/3year/sem1/vlsi.pdf",
+              "embedded system": "http://localhost:3000/aktu/2024/btech/ece/3year/sem1/es.pdf",
+              "antennas and wave propgation": "http://localhost:3000/aktu/2024/btech/ece/3year/sem1/awp.pdf"
+            },
+            "Semester 2": {
+              "wireless comunnication": "http://localhost:3000/aktu/2024/btech/ece/3year/sem2/wc.pdf",
+              "IOT": "http://localhost:3000/aktu/2024/btech/ece/3year/sem2/iot.pdf",
+              "optical fiber comunication": "http://localhost:3000/aktu/2024/btech/ece/3year/sem2/ofc.pdf",
+              "biomedical electronics": "http://localhost:3000/aktu/2024/btech/ece/3year/sem2/be.pdf"
+            }
+          },
+          "4th Year": {
+            "Semester 1": {
+              "specialization in robotics": "http://localhost:3000/aktu/2024/btech/ece/4year/sem1/sr.pdf",
+              "radar system": "http://localhost:3000/aktu/2024/btech/ece/4year/sem1/rs.pdf"
+             
+            },
+            "Semester 2": {
+              "specialization in robotics": "http://localhost:3000/aktu/2024/btech/ece/4year/sem2/sr.pdf",
+              "radar system": "http://localhost:3000/aktu/2024/btech/ece/4year/sem2/rs.pdf"
+            }
+          }
+            
+          }
+        },
+        "mechanical": {
+          "1st Year": {
+           "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/math.pdf",
+              " Physics 1" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/phy.pdf",
+              " Programming for Problem Solving c" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/c.pdf",
+              
+              " chemistry" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/chem.pdf",
+              "engineering mechanics" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/em.pdf",
+              "Basic Electrical Engineering" :"http://localhost:3000/aktu/2024/btech/mechanical/1year/sem1/bee.pdf"
+            },
+            "Semester 2": {
+              "mathematical -2": "http://localhost:3000/aktu/2024/btech/mechanical/1year/sem2/math.pdf",
+              "Engineering Chemistry": "http://localhost:3000/aktu/2024/btech/mechanical/1year/sem2/chem.pdf",
+              "basic of mechanical engenering": "http://localhost:3000/aktu/2024/btech/mechanical/1year/sem2/bme.pdf",
+              "Engineering physics": "http://localhost:3000/aktu/2024/btech/mechanical/1year/sem2/phy.pdf",
+              
+              "Data structures and algo": "http://localhost:3000/aktu/2024/btech/mechanical/1year/sem2/dsa.pdf"
+            }
+          },
+          "2nd Year": {
+           "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/t.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/fm.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/sm.pdf",
+              "manufacturing processes": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/mp.pdf",
+              "engeniring materials": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/em.pdf"
+            },
+            "Semester 2": {
+              "kinetics of machine": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/km.pdf",
+              "heat and mass transfer": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/hmt.pdf",
+              "internal combination engines": "http://localhost:3000/aktu/2024/btech/mechanical/2year/sem1/ice.pdf"
+            }
+          },
+          "3rd Year": {
+           "Semester 1": {
+              "dynamics of machine": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem1/dm.pdf",
+              " Design of machine elements": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem1/dme.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem1/mt.pdf"
+            },
+            "Semester 2": {
+              "robicts": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem2/r.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem2/ie.pdf",
+              "cad": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem2/cad.pdf",
+              "finite element analyysic": "http://localhost:3000/aktu/2024/btech/mechanical/3year/sem2/fea.pdf"
+            }
+          },
+          "4th Year": {
+           "Semester 1": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem1/am.pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem1/re.pdf",
+              "final year project": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem1/math.pdf"
+            },
+            "Semester 2": {
+              "Advance manufacturing": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem2/ae(1).pdf",
+              "renewaable energy": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem2/re.pdf",
+              "final year project": "http://localhost:3000/aktu/2024/btech/mechanical/4year/sem2/math.pdf"
+            }
+          }
+        }
+      },
+      "M.Tech":{
+        "CSE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/mtech/cse/1year/sem1/math.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem1/phy.pdf",
+                " chemistry": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem1/chem.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem1/bee.pdf",
+                 "computer programing":"http://localhost:3000/aktu/2024/mtech/cse/1year/sem1/cp.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem2/math.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem2/bee.pdf",
+              "DSA": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem2/dsa.pdf",
+              "engering materials": "http://localhost:3000/aktu/2024/mtech/cse/1year/sem2/em.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/da.pdf.pdf",
+              "theory of computation": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/tc.pdf.pdf",
+              "web technology": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/se.pdf.pdf",
+              "AI": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/ai.pdf.pdf",
+              "probability and ststics": "http://localhost:3000/aktu/2024/mtech/cse/2year/sem2/ps.pdf.pdf"
+            }
+          }
+          
+        },
+        "ECE": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/mtech/ece/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enginering": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2" : "http://localhost:3000/aktu/2024/mtech/ece/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2024/mtech/ece/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+
+            "Semester 1": {
+              "electronic device and circuit": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem1/edc.pdf.pdf",
+              "signals and system": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem1/ss.pdf.pdf",
+              "network anaysis": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem1/na.pdf.pdf",
+              "analog circuit": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem1/ac.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem1/de.pdf.pdf"
+            },
+            "Semester 2": {
+              "analog comunication": "",
+              "microprocessors and microcontroler": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem2/mm.pdf",
+              "control system": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem2/ece.pdf",
+              "vlsl design": "http://localhost:3000/aktu/2024/mtech/ece/2year/sem2/vlsi.pdf"
+           }
+         }
+          
+        },
+        "it": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/mtech/it/1year/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/bee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/em.pdf.pdf"
+            }
+          },
+
+         "2nd Year": {
+            "Semester 1": {
+              "Discrete Mathematics": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/dm.pdf.pdf",
+              "oops(java)": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/java.pdf.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/de.pdf.pdf",
+              "OPERATING SYSTEM": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/os.pdf.pdf",
+              "computer network": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/cn.pdf.pdf",
+              "DBMS": "http://localhost:3000/aktu/2024/mtech/it/1year/sem1/dbms.pdf.pdf"
+            },
+            "Semester 2": {
+              "design and analysis of algo": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/daa.pdf.pdf",
+              "theory of computation": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/tc.pdf.pdf",
+              "web technology": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/wt.pdf.pdf",
+              "software engneering": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/se.pdf.pdf",
+              
+              "probability and ststics": "http://localhost:3000/aktu/2024/mtech/it/1year/sem2/ps.pdf.pdf"
+            }
+          }
+        
+        },
+        "mechanical": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1" :"http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem1/math.pdf.pdf",
+               " Physics 1": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem1/phy.pdf.pdf",
+                " chemistry": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem1/chem.pdf.pdf",
+                 "basic electrical and electronic enfginering": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem1/beee.pdf.pdf",
+                 "computer programing": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem1/cp.pdf.pdf"
+
+            },
+            "Semester 2": {
+              "Mathematics 2": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem2/math.pdf.pdf",
+              "basic electronics engineering": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem2/bee.pdf.pdf",
+              "DSA": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem2/dsa.pdf.pdf",
+              "engering materials": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem2/em.pdf.pdf",
+              "manufactring materials": "http://localhost:3000/aktu/2024/mtech/mechanical/year1/sem2/mm.pdf.pdf"
+            }
+          },
+
+          "2nd Year": {
+            "Semester 1": {
+              "thermodynamics": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem1/t.pdf.pdf",
+              "fluid mechanics": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem1/fm.pdf.pdf",
+              "strength of matarils": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem1/sm.pdf.pdf",
+              "manufacturing tecnology": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem1/mt.pdf.pdf",
+              "material science": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem1/ms.pdf.pdf"
+            },
+            "Semester 2": {
+              "heat transfer": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem2/ht.pdf.pdf",
+              "machine design": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem2/md.pdf.pdf",
+              "dynamic of machinery": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem2/dm.pdf.pdf",
+              "industrial engineering": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem2/ie.pdf.pdf",
+              "mechatronics": "http://localhost:3000/aktu/2024/mtech/mechanical/year2/sem2/m.pdf.pdf"
+            }
+          }
+        } 
+      
+        
+      },
+      "BCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "Mathematics 1": "http://localhost:3000/aktu/2024/bca/1year/sem1/math.pdf",
+              "programing in c": "http://localhost:3000/aktu/2024/bca/1year/sem1/c.pdf",
+              "digital electronics": "http://localhost:3000/aktu/2024/bca/1year/sem1/de.pdf",
+              "fundamental of computer": "http://localhost:3000/aktu/2024/bca/1year/sem1/fc.pdf"
+            },
+            "Semester 2": {
+              "mathematics -2": "http://localhost:3000/aktu/2024/bca/1year/sem2/math.pdf",
+              "dsa": "http://localhost:3000/aktu/2024/bca/1year/sem2/dsa.pdf",
+              "DBMS": "http://localhost:3000/aktu/2024/bca/1year/sem2/dbms.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2024/bca/1year/sem2/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2024/bca/1year/sem2/os.pdf"
+            }
+
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "Computer Networks": "http://localhost:3000/aktu/2024/bca/2year/sem1/cn.pdf",
+              "web devlopment": "http://localhost:3000/aktu/2024/bca/2year/sem1/wd.pdf",
+              "Software Engineering": "http://localhost:3000/aktu/2024/bca/2year/sem1/se.pdf",
+              "phython programing": "http://localhost:3000/aktu/2024/bca/2year/sem1/pp.pdf"
+            },
+            "Semester 2": {
+              "java": "http://localhost:3000/aktu/2024/bca/2year/sem2/java.pdf",
+              "Computer grapic": "http://localhost:3000/aktu/2024/bca/2year/sem2/cg.pdf",
+              "Ai": "http://localhost:3000/aktu/2024/bca/2year/sem2/ai.pdf",
+              "Cloud computing": "http://localhost:3000/aktu/2024/bca/2year/sem2/cc.pdf",
+              "Cyber Security": "http://localhost:3000/aktu/2024/bca/2year/sem2/cs.pdf"
+            }
+
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "mobile app devlopment": "http://localhost:3000/aktu/2024/bca/3year/sem1/mad.pdf",
+              "big data analytics": "http://localhost:3000/aktu/2024/bca/3year/sem1/bda.pdf",
+              "iot": "http://localhost:3000/aktu/2024/bca/3year/sem1/iot.pdf",
+              "blockchain technologhy": "http://localhost:3000/aktu/2024/bca/3year/sem1/bt.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2024/bca/3year/sem1/dm.pdf"
+            },
+            "Semester 2": {
+              "machine learning": "http://localhost:3000/aktu/2024/bca/3year/sem2/ml.pdf",
+              "data science": "http://localhost:3000/aktu/2024/bca/3year/sem2/ds.pdf",
+              "devops": "http://localhost:3000/aktu/2024/bca/3year/sem2/dev.pdf"
+              }
+          } 
+        }
+      },
+      "MCA": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "mathematical foundation for computer science": "http://localhost:3000/aktu/2024/mca/1year/sem1/mfcs.pdf",
+              "programing in  c": "http://localhost:3000/aktu/2024/mca/1year/sem1/c.pdf",
+              "dbms": "http://localhost:3000/aktu/2024/mca/1year/sem1/dbms.pdf",
+              "Computer Organization and Architecture": "http://localhost:3000/aktu/2024/mca/1year/sem1/coa.pdf"
+            },
+            "Semester 2": {
+              "DSA": "http://localhost:3000/aktu/2024/mca/1year/sem2/dsa.pdf",
+              "oops(c++)": "http://localhost:3000/aktu/2024/mca/1year/sem2/oops.pdf",
+              "operating system": "http://localhost:3000/aktu/2024/mca/1year/sem2/os.pdf",
+              "Computer network": "http://localhost:3000/aktu/2024/mca/1year/sem2/cn.pdf",
+              "Cweb tecnology": "http://localhost:3000/aktu/2024/mca/1year/sem2/wt.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "design and analysic of algo": "http://localhost:3000/aktu/2024/mca/2year/sem1/daa.pdf",
+              "Ai": "http://localhost:3000/aktu/2024/mca/2year/sem1/ai.pdf",
+              "mobile computing": "http://localhost:3000/aktu/2024/mca/2year/sem1/mc.pdf",
+              "cloud security": "http://localhost:3000/aktu/2024/mca/2year/sem1/cs.pdf",
+              "cloud computing": "http://localhost:3000/aktu/2024/mca/2year/sem1/cc.pdf"
+            },
+            "Semester 2": {
+              "big data analytics": "http://localhost:3000/aktu/2024/mca/2year/sem2/bd.pdf",
+              "blocked chain tecnology": "http://localhost:3000/aktu/2024/mca/2year/sem2/bct.pdf",
+              "IOT": "http://localhost:3000/aktu/2024/mca/2year/sem2/iot.pdf",
+              "devops": "http://localhost:3000/aktu/2024/mca/2year/sem2/dev.pdf"
+            }
+          }
+          
+        }
+      },
+      "bba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "principle of management": "http://localhost:3000/aktu/2024/bba/1year/1sem/bm.pdf",
+              "financial Accounting": "http://localhost:3000/aktu/2024/bba/1year/1sem/fa.pdf",
+              "microeconomics for business": "http://localhost:3000/aktu/2024/bba/1year/1sem/mb.pdf",
+              "business mathematics": "http://localhost:3000/aktu/2024/bba/1year/1sem/bm.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2024/bba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "organization behaviour": "http://localhost:3000/aktu/2024/bba/1year/2sem/ob.pdf",
+              "business law": "http://localhost:3000/aktu/2024/bba/1year/2sem/bm.pdf",
+              "marketing managment": "http://localhost:3000/aktu/2024/bba/1year/2sem/mm.pdf",
+              "cost accounting": "http://localhost:3000/aktu/2024/bba/1year/2sem/ca.pdf",
+              "quantative technology for business": "http://localhost:3000/aktu/2024/bba/1year/2sem/qtb.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "human recorse mangment": "http://localhost:3000/aktu/2024/bba/2year/1sem/hrm.pdf",
+              "financial managment": "http://localhost:3000/aktu/2024/bba/2year/1sem/fm.pdf",
+              "consumer managment": "http://localhost:3000/aktu/2024/bba/2year/1sem/cm.pdf",
+              "MIS": "http://localhost:3000/aktu/2024/bba/2year/1sem/mis.pdf",
+              "business resarch method": "http://localhost:3000/aktu/2024/bba/2year/1sem/brm.pdf"
+            },
+            "Semester 2": {
+              "operation managment": "http://localhost:3000/aktu/2024/bba/2year/2sem/om.pdf",
+              "international business": "http://localhost:3000/aktu/2024/bba/2year/2sem/ib.pdf",
+              "banking and insuransce": "http://localhost:3000/aktu/2024/bba/2year/2sem/bi.pdf",
+              "digital marketing": "http://localhost:3000/aktu/2024/bba/2year/2sem/dm.pdf",
+              "Ce-commerce": "http://localhost:3000/aktu/2024/bba/2year/2sem/cc.pdf"
+            }
+          },
+          "3rd Year": {
+            "Semester 1": {
+              "Strageic managment ": "http://localhost:3000/aktu/2024/bba/3year/1sem/sm.pdf",
+              "financial marketing": "http://localhost:3000/aktu/2024/bba/3year/1sem/fm.pdf",
+              "sales and distributing mangment": "http://localhost:3000/aktu/2024/bba/3year/1sem/sd.pdf",
+              "taxation for business": "http://localhost:3000/aktu/2024/bba/3year/1sem/tb.pdf",
+              "business analytics": "http://localhost:3000/aktu/2024/bba/3year/1sem/ba.pdf"
+            },
+            "Semester 2": {
+              "leadership and change mangment": "http://localhost:3000/aktu/2024/bba/3year/2sem/lcm.pdf",
+              "investment and portfolio mangment": "http://localhost:3000/aktu/2024/bba/3year/2sem/ipm.pdf",
+              "retail mangment": "http://localhost:3000/aktu/2024/bba/3year/2sem/rm.pdf",
+              "corporate governance": "http://localhost:3000/aktu/2024/bba/3year/2sem/cg.pdf",
+              "logistics and supply chain mangment": "http://localhost:3000/aktu/2024/bba/3year/2sem/lscm.pdf"
+            }
+          }
+          
+        }
+      },
+      "Mba": {
+        "general": {
+          "1st Year": {
+            "Semester 1": {
+              "managerial economics": "http://localhost:3000/aktu/2024/mba/1year/1sem/me.pdf",
+              "finacial Accunting and reporting": "http://localhost:3000/aktu/2024/mba/1year/1sem/fa.pdf",
+              "organization behaviour": "http://localhost:3000/aktu/2024/mba/1year/1sem/ob.pdf",
+              "margeting managment": "http://localhost:3000/aktu/2024/mba/1year/1sem/mm.pdf",
+              "quantative methods for business": "http://localhost:3000/aktu/2024/mba/1year/1sem/qmb.pdf",
+              "business law and ethics": "http://localhost:3000/aktu/2024/mba/1year/1sem/ble.pdf",
+              "Computer Application in bussiness": "http://localhost:3000/aktu/2024/mba/1year/1sem/cab.pdf"
+            },
+            "Semester 2": {
+              "financial manangment": "http://localhost:3000/aktu/2024/mba/1year/2sem/fm.pdf",
+              "human resourse managment": "http://localhost:3000/aktu/2024/mba/1year/2sem/hrm.pdf",
+              "opertion and supply chain mangment": "http://localhost:3000/aktu/2024/mba/1year/2sem/osm.pdf",
+              "reserach methodology": "http://localhost:3000/aktu/2024/mba/1year/2sem/rm.pdf",
+              "business analytics": "http://localhost:3000/aktu/2024/mba/1year/2sem/ba.pdf",
+              "strtegics managment": "http://localhost:3000/aktu/2024/mba/1year/2sem/sm.pdf",
+              "corporate social responsibility": "http://localhost:3000/aktu/2024/mba/1year/2sem/csr.pdf",
+              "enterprenurship and innovation mangment": "http://localhost:3000/aktu/2024/mba/1year/2sem/eim.pdf"
+            }
+          },
+          "2nd Year": {
+            "Semester 1": {
+              "business policy and competitive strategy": "http://localhost:3000/aktu/2024/mba/2year/1sem/bpc.pdf",
+              "leadrship and charge managment": "http://localhost:3000/aktu/2024/mba/2year/1sem/lcm.pdf",
+              "international business and trade": "http://localhost:3000/aktu/2024/mba/2year/1sem/ibt.pdf"
+            },
+            "Semester 2": {
+              "corporate governance and business ethics": "http://localhost:3000/aktu/2024/mba/2year/2sem/cgb.pdf",
+              "negotatiation and conflict mangment": "http://localhost:3000/aktu/2024/mba/2year/2sem/ncm.pdf",
+              "emrgening trends in bussiness": "http://localhost:3000/aktu/2024/mba/2year/2sem/etb.pdf"
+            }
+          }
+          
+        }
+      }
+    
+  }
+}
+  
